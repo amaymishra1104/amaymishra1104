@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=AMAY%20MISHRA&fontAlign=50&fontAlignY=37&fontSize=52&fontColor=ffffff&desc=AI%2FML%20Engineer%20%7C%20Agentic%20Systems%20%7C%20Full-Stack&descAlign=50&descAlignY=57&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/amaymishra1104">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+AI+agents+that+don't+trust+their+own+model;RAG+pipelines+%7C+Security-first+architecture;Kaggle+Expert+%C2%B7+Top+~4%25+Globally" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+AI+agents+that+don't+trust+their+own+model;RAG+pipelines+%7C+Security-first+architecture;Kaggle+Expert+%C2%B7+Top+~3%25+Globally" alt="Typing SVG" />
 </a>
 
 <p>
