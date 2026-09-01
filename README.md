@@ -42,7 +42,7 @@ I like building systems where the hard part isn't *"can an LLM do this"* but *"w
 <td valign="top" width="50%">
 
 **🏆 Achievements**
-- 🥇 Kaggle Dataset Expert — **#298 / 10,800+**
+- 🥇 Kaggle Dataset Expert — **#280 / 10,800+**
 - 🥈 4th Place, HackWise Hackathon *(IIM Indore)*
 - 🚀 Amazon ML Hackathon · AI Manthan · Ethos
 
