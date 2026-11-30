@@ -185,5 +185,5 @@ Predicts product prices from multimodal data (images, text, tabular) **without e
 <img src="https://raw.githubusercontent.com/andreiglingeanu/andreiglingeanu/main/rainbow-line.gif" width="100%" height="5px">
 
 <p align="center">
-📫 <a href="mailto:amaymishra1104@gmail.com">amaymishra1104@gmail.com</a> · 🔗 <a href="https://www.linkedin.com/in/amay-mishra-419766331">LinkedIn</a> · 🌐 <a href="https://amaymishra1104.github.io/Portfolio">Portfolio</a>
+📫 <a href="mailto:amaymishra1104@gmail.com">amaymishra1104@gmail.com</a> · 🔗 <a href="https://www.linkedin.com/in/amay-mishra-419766331">LinkedIn</a> · 🌐 <a href="https://portfolio-mu-roan-36.vercel.app/">Portfolio</a>
 </p>
