@@ -10,7 +10,7 @@
   <a href="https://github.com/amaymishra1104"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/amay-mishra-419766331"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:amaymishra1104@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://amaymishra1104.github.io/Portfolio"><img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://portfolio-mu-roan-36.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=amaymishra1104&label=PROFILE%20VIEWS&color=a78bfa&style=for-the-badge"/>
